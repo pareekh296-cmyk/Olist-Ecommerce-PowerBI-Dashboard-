@@ -1,6 +1,3 @@
-<img width="1528" height="1066" alt="image" src="https://github.com/user-attachments/assets/82f886fa-14b0-422a-a644-7b442e6fdebf" /># Olist E-Commerce Sales & Performance Dashboard (Power BI)
-
-
 ## Project Overview
 
 An interactive Power BI dashboard analyzing 99,441 e-commerce orders and 96,096 unique customers across Brazil to evaluate sales performance, payment behavior, product category demand, and delivery efficiency.
