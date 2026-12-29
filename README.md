@@ -27,6 +27,7 @@ An end-to-end executive Power BI dashboard analyzing 99,441 orders, 96,096 custo
 
 
 ## Repository Files
+<img width="946" height="435" alt="image" src="https://github.com/user-attachments/assets/a971057d-e71a-4e08-9a67-dcf061b3200d" />
 
-• Olist_Ecommerce_Dashboard.pbix — Interactive Power BI report file
-• dashboard_screenshot.png — High-resolution dashboard overview
+[View Dashboard PDF](olist-ecommerce-dashboard.pdf)
+
